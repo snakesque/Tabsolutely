@@ -53,7 +53,7 @@ To install Tabsolutely:
 1. Clone or download the repository:
 
    ```bash
-   git clone <your-repo-link>
+   git clone https://github.com/snakesque/Tabsolutely.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** in the top-right corner.
