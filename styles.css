@@ -1,0 +1,147 @@
+/* Universal box-sizing to prevent overflow issues (suggested by ChatGPT) */
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #ffd93d; 
+    --secondary: #ff6b6b;
+    --accent: #6bcb77;
+    --bg: #fff8ef;
+    --text: #2c2c2c;
+    --hover: #fff2b2;   
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    width: 250px;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-family: 'Chewy', cursive;
+    font-size: 30px;
+    font-weight: 700;
+    color: #2b2d42;
+    margin: 0;
+    flex-shrink: 0; /* keeps text from squishing (suggested by ChatGPT) */
+}
+
+#tabCount {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-left: auto; /* pushes it fully right (suggested by ChatGPT) */
+    padding-left: 12px; /* adds breathing room from title (suggested by ChatGPT) */
+    white-space: nowrap;
+}
+
+button {
+    margin-top: 5px;
+    padding: 6px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: none;
+    background: var(--primary);
+    color: var(--text);
+}
+
+button:hover {
+    background: var(--hover);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 10px;
+    margin: 2px 0;
+    border-radius: 5px;
+    border-bottom: 1px solid var(--primary);
+}
+
+li:hover {
+    background-color: var(--hover);
+}
+
+button.remove-btn {
+    background: none;
+    border: none;
+    color: var(--secondary);
+    cursor: pointer;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+button.remove-btn:hover {
+    background: #ffe5e5;
+}
+
+#undoPrompt {
+    display: none;
+    margin-bottom: 8px;
+    padding: 6px;
+    border: 1px solid var(--primary);
+    border-radius: 6px;
+    background: var(--hover);
+    font-size: 14px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#undoBtn {
+    margin-left: 8px;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 4px;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+}
+
+/* SEARCH BAR (help from ChatGPT) */
+#searchBar {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+    margin-bottom: 8px;
+}
+
+#searchBar:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 5px var(--primary);
+}
+
+/* BUTTONS (layout and spacing help from ChatGPT) */
+.buttonGroup {
+    display: flex;
+    gap: 8px; /* spacing between buttons */
+    margin-bottom: 10px;
+}
+
+.buttonGroup button {
+    flex: 1; /* makes all buttons equal width */
+}

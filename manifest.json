@@ -1,0 +1,18 @@
+{
+    "manifest_version":3,
+    "name": "Tabsolutely",
+    "description":"Tabsolutely no more chaos - organize, snooze, and manage your tabs.",
+    "version":"1.0",
+    "permissions":["tabs", "storage"],
+    "action":{
+        "default_popup":"popup.html",
+        "default_icon":{
+            "16": "icons/fortune-teler.png",
+            "48": "icons/fortune-teler.png",
+            "128": "icons/fortune-teler.png"
+        }
+    },
+    "background": {
+        "service_worker": "background.js"
+    }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>TABSOLUTELY</title>
+        <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <!--Heading-->
+        <div class="header">
+            <h1>TABSOLUTELY <span id="tabCount">Tabs Opened: 0</span></h1>    
+        </div>
+
+        <!--Search Bar-->
+        <input type="text" id="searchBar" placeholder="Search tabs...">
+
+        <!--BUTTONS-->
+        <div class="buttonGroup">
+            <button id="groupButton">Group</button>
+            <button id="ungroupButton">Ungroup</button>
+        </div>
+
+        <!--DYNAMIC TABS CONTAINER-->
+        <div id="tabsContainer"></div>
+        
+        <!--UNDO PROMPT-->
+        <div id="undoPrompt">
+            <span id="undoText" style="display: flex;"></span>
+            <button id="undoBtn">Undo</button>
+        </div>
+
+        <!--JavaScript-->
+        <script src="popup.js"></script>
+    </body>
+</html>
